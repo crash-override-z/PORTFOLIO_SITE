@@ -25,7 +25,7 @@ Hello
 
 
 
-PORTFLIO PRGROSS 
+PORTFLIO PRGROSS
 
 
 - **Tues Dec 1st   2** hour battle the repo 25 min, make new folder for scratch portflio, 30 min microsoft class doing basics
@@ -46,5 +46,17 @@ Added a project call-to-action section and explored displaying personal interest
 Reviewed navigation and dark-mode styling: Bootstrap’s default link color, the theme-toggle icon, and lighter text for readability.
 For a full-width nav divider, use the background guide-line color (rgba(80, 80, 80, 0.12)) as a bottom border on the full-width header—not the inner Bootstrap container.
 - **Thur Dec 10th**
+3 hours batttle boostrap cards hard, create new clean repo with copys, add new avatar to bottom of page, spacing of elements for new section of my prjects
 
 - **Fri Dec  11 th**
+
+- **Mon Dec 14th**
+ hours batttle boostrap cards hard, create new clean repo with copys, add new avatar to bottom of page, spacing of elements created footer and scroll for content
+
+ - **Tue Dec 14th**
+
+ - **Wed Dec 15th**
+
+ - **Thur Dec 16th**
+
+ - **Fri  Dec 17th**

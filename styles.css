@@ -6,18 +6,22 @@
  {
   Font-family: "Quicksand", sans-serif;
   font-size: 16px;
-  font-weight: 400;  
+  font-weight: 400;
   color: #555;
+}
+/* backgrond color of main page */
+body {
+  background-color: rgb(205, 200, 134);
 }
 
 .site-header {
-  background: #fff;
+  background: rgb(205, 200, 134);
   border-bottom: 1px solid rgba(80, 80, 80, 0.12);
 }
 
 .top-nav {
-  background-color: #ffffff;
-  color: #fff;
+  background-color: rgb(205, 200, 134);
+  color: rgb(205, 200, 134);
   margin-bottom: 25px;
   margin-top: 10px;
   padding: 8px 10px;
@@ -181,4 +185,46 @@ body > * {
   object-fit: cover;
   object-position: top;
   border-radius: 6px;
+}
+
+@media (min-width: 992px) {
+  body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .site-header {
+    flex: 0 0 auto;
+  }
+
+  main.hero-section {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-gutter: stable;
+    margin-block: 1rem;
+    padding: 1.5rem 2rem 3rem !important;
+    border: 1.5px solid rgb(207, 207, 207);
+    border-radius: 7px;
+    background-color: var(--bs-body-bg);
+    box-shadow: 0 5px 25px rgb(184, 184, 184);
+  }
+}
+.avatar-img {
+     width: 250px;
+  height: 250px;
+  object-position: 50% 40%;
+  object-fit: cover;
+
+}
+
+.instagram_icon {
+  color:  #555;
+}
+
+.envelope_icon {
+  color:  #555;
 }
