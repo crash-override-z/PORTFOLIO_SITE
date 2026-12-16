@@ -44,6 +44,7 @@ Refined the hero introduction and skill-card copy, including “Human focus from
 Kept the skill cards on Bootstrap’s responsive grid and used h-100 so cards in a row can align evenly.
 Added a project call-to-action section and explored displaying personal interests as pills.
 Reviewed navigation and dark-mode styling: Bootstrap’s default link color, the theme-toggle icon, and lighter text for readability.
+
 For a full-width nav divider, use the background guide-line color (rgba(80, 80, 80, 0.12)) as a bottom border on the full-width header—not the inner Bootstrap container.
 - **Thur Dec 10th**
 3 hours batttle boostrap cards hard, create new clean repo with copys, add new avatar to bottom of page, spacing of elements for new section of my prjects
@@ -53,8 +54,13 @@ For a full-width nav divider, use the background guide-line color (rgba(80, 80, 
 - **Mon Dec 14th**
  hours batttle boostrap cards hard, create new clean repo with copys, add new avatar to bottom of page, spacing of elements created footer and scroll for content
 
- - **Tue Dec 14th**
-
+ - **Tue Dec 15th**
+- - Worked on styling and layout for the inner-scroll panel and clarified which CSS rule controls it.
+- - Experimented with Bootstrap carousel controls, then shifted toward a process section with step links and a large text-and-image card.
+- - Learned how Bootstrap’s flex nav and grid columns affect layout, including why the card should sit below the step links and how the image affects card height.
+- - Evaluated making the process communicate both UX design and full-stack development.
+- - Cleaned trailing whitespace, staged the changes, and committed/pushed a38f0e5 to main.
+Tested the push sound and discussed using a dry run to check the clip rotation.
  - **Wed Dec 15th**
 
  - **Thur Dec 16th**

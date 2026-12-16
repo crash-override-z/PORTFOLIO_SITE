@@ -228,3 +228,7 @@ body > * {
 .envelope_icon {
   color:  #555;
 }
+
+.How_I_Work {
+  text-justify: start;
+}
